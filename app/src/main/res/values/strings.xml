@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Grievance Portal</string>
+    <string name="app_name_short">GP Gondia</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="submit">Submit Suggestion</string>
+    <string name="logout">Logout</string>
+    <string name="no_submissions">No submissions yet.\nTap the button below to submit your first suggestion!</string>
+    <string name="no_results">No suggestions found for this filter.</string>
+</resources>

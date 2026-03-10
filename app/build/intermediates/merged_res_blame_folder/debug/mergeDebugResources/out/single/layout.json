@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_create_admin.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_create_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_hodstudents.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_hodstudents.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_suggestion_detail.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_suggestion_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\item_dropdown.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_dropdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_admin_suggestion_detail.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_admin_suggestion_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_student_dashboard.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_submit_suggestion.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_submit_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_all_suggestions.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_all_suggestions.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\item_suggestion.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\item_admin.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_my_submissions.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_my_submissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\activity_admin_dashboard.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.gpgondia.studentgrievance.app-mergeDebugResources-46:/layout/item_all_suggestion.xml",
+        "source": "com.gpgondia.studentgrievance.app-main-49:/layout/item_all_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\item_student.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-mergeDebugResources-46:\\layout\\item_all_suggestion.xml",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_all_suggestion.xml"
+    }
+]

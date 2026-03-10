@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark navy theme palette -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="accent">#42A5F5</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Dark theme backgrounds -->
+    <color name="bg_dark">#060F1E</color>
+    <color name="bg_surface">#0A1728</color>
+    <color name="bg_card">#0D1F35</color>
+    <color name="bg_card2">#091522</color>
+    <color name="bg_input">#0A1A2E</color>
+    <color name="background">#060F1E</color>
+    <color name="surface">#0D1F35</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E8F4FF</color>
+    <color name="text_secondary">#607D8B</color>
+    <color name="text_hint">#37474F</color>
+
+    <!-- Status -->
+    <color name="status_pending">#FFB74D</color>
+    <color name="status_reviewed">#42A5F5</color>
+    <color name="status_accepted">#66BB6A</color>
+    <color name="status_rejected">#EF5350</color>
+
+    <!-- Borders -->
+    <color name="border">#0E2235</color>
+    <color name="divider">#0A1A28</color>
+</resources>

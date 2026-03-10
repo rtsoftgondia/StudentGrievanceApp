@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#42A5F5</color>
+    <color name="background">#060F1E</color>
+    <color name="bg_card">#0D1F35</color>
+    <color name="bg_card2">#091522</color>
+    <color name="bg_dark">#060F1E</color>
+    <color name="bg_input">#0A1A2E</color>
+    <color name="bg_surface">#0A1728</color>
+    <color name="border">#0E2235</color>
+    <color name="divider">#0A1A28</color>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="status_accepted">#66BB6A</color>
+    <color name="status_pending">#FFB74D</color>
+    <color name="status_rejected">#EF5350</color>
+    <color name="status_reviewed">#42A5F5</color>
+    <color name="surface">#0D1F35</color>
+    <color name="text_hint">#37474F</color>
+    <color name="text_primary">#E8F4FF</color>
+    <color name="text_secondary">#607D8B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Student Grievance Portal</string>
+    <string name="app_name_short">GP Gondia</string>
+    <string name="gcm_defaultSenderId" translatable="false">121830186528</string>
+    <string name="google_api_key" translatable="false">AIzaSyARmZoExWH6XAnt4cBoqLV0j5q8wHOehTc</string>
+    <string name="google_app_id" translatable="false">1:121830186528:android:8200cbe29f3e8336b46645</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyARmZoExWH6XAnt4cBoqLV0j5q8wHOehTc</string>
+    <string name="google_storage_bucket" translatable="false">studentgrienanceapp.firebasestorage.app</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="no_results">No suggestions found for this filter.</string>
+    <string name="no_submissions">No submissions yet.\nTap the button below to submit your first suggestion!</string>
+    <string name="project_id" translatable="false">studentgrienanceapp</string>
+    <string name="register">Register</string>
+    <string name="submit">Submit Suggestion</string>
+    <style name="DarkEditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+    <style name="DarkToolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/bg_surface</item>
+        <item name="titleTextColor">@color/text_primary</item>
+    </style>
+    <style name="Theme.StudentGrievance" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#060F1E</item>
+        <item name="colorAccent">#42A5F5</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:fitsSystemWindows">true</item>
+        <item name="editTextStyle">@style/DarkEditText</item>
+    </style>
+    <style name="Theme.StudentGrievance.NoActionBar" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#060F1E</item>
+        <item name="colorAccent">#42A5F5</item>
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+    <style name="Theme.StudentGrievance.Splash" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">#060F1E</item>
+        <item name="android:navigationBarColor">#060F1E</item>
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorAccent">#42A5F5</item>
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+</resources>

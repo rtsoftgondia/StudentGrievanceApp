@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121830186528",
+    "project_id": "studentgrienanceapp",
+    "storage_bucket": "studentgrienanceapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121830186528:android:8200cbe29f3e8336b46645",
+        "android_client_info": {
+          "package_name": "com.gpgondia.studentgrievance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARmZoExWH6XAnt4cBoqLV0j5q8wHOehTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

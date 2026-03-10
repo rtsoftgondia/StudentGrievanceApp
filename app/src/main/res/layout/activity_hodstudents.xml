@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060F1E"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#0A1728"
+        app:titleTextColor="#E8F4FF"/>
+
+    <!-- Count banner -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="#0A1728" android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp" android:paddingRight="16dp"
+        android:paddingTop="8dp" android:paddingBottom="10dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="@drawable/bg_badge" android:paddingLeft="10dp"
+            android:paddingRight="10dp" android:paddingTop="4dp" android:paddingBottom="4dp"
+            android:layout_marginEnd="10dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="👥" android:textSize="11sp" android:layout_marginEnd="5dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Students" android:textColor="#90CAF9" android:textSize="10sp"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tv_count"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textColor="#37474F" android:textSize="11sp"/>
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="@drawable/bg_divider_accent"/>
+
+    <ProgressBar android:id="@+id/progress_bar"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="60dp"
+        android:visibility="gone"/>
+
+    <!-- Empty state -->
+    <LinearLayout android:id="@+id/tv_empty"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center"
+        android:paddingTop="80dp" android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="👥" android:textSize="48sp" android:gravity="center"
+            android:layout_marginBottom="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="No students found" android:textColor="#E8F4FF"
+            android:textSize="16sp" android:textStyle="bold" android:gravity="center"
+            android:layout_marginBottom="6dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="No registered students in this department yet."
+            android:textColor="#37474F" android:textSize="12sp" android:gravity="center"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_view"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:paddingLeft="14dp" android:paddingRight="14dp"
+        android:paddingTop="12dp" android:clipToPadding="false"/>
+
+</LinearLayout>

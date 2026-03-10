@@ -1,0 +1,302 @@
+[
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_hodstudents.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_hodstudents.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_card_orange.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_card_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_card_glow_orange.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_card_glow_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_icon_green.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_icon_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_role_chip_mentor.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_role_chip_mentor.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_all_suggestions.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_all_suggestions.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_item_dropdown.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_dropdown.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_card_glow_green.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_card_glow_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_feature_card.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_feature_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_item_admin.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_splash_gradient.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_splash_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_stat_card_green.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_stat_card_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_card_green.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_card_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_institute_card.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_institute_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_divider_accent.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_divider_accent.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_avatar_large.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_avatar_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_hero_header.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_hero_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_btn_primary.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_btn_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_circle_top.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_circle_top.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_admin_dashboard.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_item_suggestion.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_card_blue.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_card_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_icon_orange.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_icon_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_info_row.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_info_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_item_student.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_my_submissions.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_my_submissions.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_logo_inner.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_logo_inner.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\menu_menu_dashboard.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\menu\\menu_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_action_icon_blue.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_action_icon_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_member_avatar.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_member_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_admin_suggestion_detail.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_admin_suggestion_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_stat_card_blue.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_stat_card_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_member_avatar_mentor.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_member_avatar_mentor.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_logo_circle.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_logo_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_circle_bottom.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_circle_bottom.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_btn_rejected.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_btn_rejected.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_role_chip.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_role_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_btn_outline.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_btn_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_view_link_chip.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_view_link_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_card_elevated.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_card_elevated.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_stat_card_orange.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_stat_card_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_team_card.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_team_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_avatar_gold.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_avatar_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_status_chip.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_status_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_create_admin.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_create_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\menu_menu_admin.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\menu\\menu_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_avatar_small.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_avatar_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_submit_suggestion.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_submit_suggestion.xml"
+    },
+    {
+        "merged": "com.gpgondia.studentgrievance.app-debug-47:/layout_item_all_suggestion.xml.flat",
+        "source": "com.gpgondia.studentgrievance.app-main-49:/layout/item_all_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_student_dashboard.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_student_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_activity_suggestion_detail.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\activity_suggestion_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_pill.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\layout_item_all_suggestion.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\layout\\item_all_suggestion.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\drawable_bg_logo_outer.xml.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\drawable\\bg_logo_outer.xml"
+    },
+    {
+        "merged": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-debug-47:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\RTSoft\\.gradle\\daemon\\9.0.0\\com.gpgondia.studentgrievance.app-main-49:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    }
+]

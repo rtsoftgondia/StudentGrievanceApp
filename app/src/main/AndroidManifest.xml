@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudentGrievance">
+
+        <!-- Splash / Launcher -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.StudentGrievance.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth -->
+        <activity android:name=".activities.LoginActivity"    android:exported="false" />
+        <activity android:name=".activities.RegisterActivity" android:exported="false" />
+
+        <!-- Student -->
+        <activity android:name=".activities.StudentDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.SubmitSuggestionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.MySubmissionsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.SuggestionDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+
+        <activity android:name=".activities.AllSuggestionsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+
+        <activity android:name=".activities.CreateAdminActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.HODStudentsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+
+        <!-- Admin -->
+        <activity android:name=".activities.AdminDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+        <activity android:name=".activities.AdminSuggestionDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.StudentGrievance.NoActionBar" />
+
+        <!-- Firebase Cloud Messaging -->
+        <service
+            android:name=".utils.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- FCM default notification channel -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="suggestions_channel" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+
+    </application>
+</manifest>

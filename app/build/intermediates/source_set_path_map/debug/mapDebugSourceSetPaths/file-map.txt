@@ -1,0 +1,50 @@
+com.gpgondia.studentgrievance.app-core-runtime-2.2.0-0 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\067bbb24b7dacb0f75dcb7c5be8a9839\transformed\core-runtime-2.2.0\res
+com.gpgondia.studentgrievance.app-jetified-ads-adservices-1.0.0-beta05-1 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\0b03c6f2c3f43d5b6ffd50b626e8183e\transformed\jetified-ads-adservices-1.0.0-beta05\res
+com.gpgondia.studentgrievance.app-browser-1.4.0-2 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\12bb4a109a30829df772d3aafa276d4a\transformed\browser-1.4.0\res
+com.gpgondia.studentgrievance.app-jetified-startup-runtime-1.1.1-3 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\1825e4c34030bb6ab472406bc180d3ab\transformed\jetified-startup-runtime-1.1.1\res
+com.gpgondia.studentgrievance.app-lifecycle-runtime-2.6.2-4 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\202fa6c60d97b66283c833a77713aefd\transformed\lifecycle-runtime-2.6.2\res
+com.gpgondia.studentgrievance.app-transition-1.5.0-5 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\2504999390e7f60df0a2d3e6bda35a1d\transformed\transition-1.5.0\res
+com.gpgondia.studentgrievance.app-jetified-activity-1.8.0-6 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\258c5ae3f47c9821792b1880154ac235\transformed\jetified-activity-1.8.0\res
+com.gpgondia.studentgrievance.app-lifecycle-viewmodel-2.6.2-7 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\2b4cb2541c84c05a155ff06b058efa6a\transformed\lifecycle-viewmodel-2.6.2\res
+com.gpgondia.studentgrievance.app-coordinatorlayout-1.1.0-8 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\3012e137bc8a800dd7e290b9308334f4\transformed\coordinatorlayout-1.1.0\res
+com.gpgondia.studentgrievance.app-appcompat-1.7.0-9 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\329a1bc993e7b97681dbb338ec2afbb6\transformed\appcompat-1.7.0\res
+com.gpgondia.studentgrievance.app-jetified-viewpager2-1.1.0-beta02-10 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\38683e121ca4fafefa6e9b062c93e61a\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.gpgondia.studentgrievance.app-jetified-annotation-experimental-1.4.0-11 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\3d4fa24cff676817210b55dac58826d3\transformed\jetified-annotation-experimental-1.4.0\res
+com.gpgondia.studentgrievance.app-constraintlayout-2.1.4-12 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\460a91b0030775b51fdc4c2ab11de30c\transformed\constraintlayout-2.1.4\res
+com.gpgondia.studentgrievance.app-jetified-profileinstaller-1.3.1-13 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\4a895e613d976a4f3af6e5fdd8d64e1d\transformed\jetified-profileinstaller-1.3.1\res
+com.gpgondia.studentgrievance.app-jetified-emoji2-views-helper-1.3.0-14 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\5110122a34227c471f7315be6d19306c\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.gpgondia.studentgrievance.app-lifecycle-livedata-2.6.2-15 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\58a65a475302cc5306f9a65773cd5a99\transformed\lifecycle-livedata-2.6.2\res
+com.gpgondia.studentgrievance.app-jetified-emoji2-1.3.0-16 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\5a0203f580ad48bf8507f4040b2f4213\transformed\jetified-emoji2-1.3.0\res
+com.gpgondia.studentgrievance.app-swiperefreshlayout-1.1.0-17 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\5c81e5ace8720314150d00f65ee3585d\transformed\swiperefreshlayout-1.1.0\res
+com.gpgondia.studentgrievance.app-jetified-savedstate-1.2.1-18 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\60dc68ab1e791847ab74c53a262e83d0\transformed\jetified-savedstate-1.2.1\res
+com.gpgondia.studentgrievance.app-jetified-credentials-1.2.0-rc01-19 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\7078d746459d9ec42ce528bbf2ab6c87\transformed\jetified-credentials-1.2.0-rc01\res
+com.gpgondia.studentgrievance.app-core-1.13.0-20 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\72f6dde8e811c39db83d08a55c1c490b\transformed\core-1.13.0\res
+com.gpgondia.studentgrievance.app-jetified-lifecycle-process-2.6.2-21 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\7a36ba1f18b727c11592b9e4381948c2\transformed\jetified-lifecycle-process-2.6.2\res
+com.gpgondia.studentgrievance.app-jetified-play-services-base-18.1.0-22 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\804bc8a8d9378ab08cfd809add2305c9\transformed\jetified-play-services-base-18.1.0\res
+com.gpgondia.studentgrievance.app-recyclerview-1.3.2-23 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\818f56218c7bb2b1ef2b9154b502d289\transformed\recyclerview-1.3.2\res
+com.gpgondia.studentgrievance.app-drawerlayout-1.1.1-24 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\8d13824b80ddb8a473ff170f1b6f7685\transformed\drawerlayout-1.1.1\res
+com.gpgondia.studentgrievance.app-material-1.12.0-25 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\8f4b33797294e799c43f7e5528a8c5c6\transformed\material-1.12.0\res
+com.gpgondia.studentgrievance.app-jetified-credentials-play-services-auth-1.2.0-rc01-26 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\932e298d2640817ac6ec95a1895e2f4d\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\res
+com.gpgondia.studentgrievance.app-jetified-core-ktx-1.13.0-27 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\93fbc2ef2f9b5cd0f6fc6ad4535c468e\transformed\jetified-core-ktx-1.13.0\res
+com.gpgondia.studentgrievance.app-fragment-1.5.4-28 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\9f2ecbfdc1c964fe177b36b61002b1c7\transformed\fragment-1.5.4\res
+com.gpgondia.studentgrievance.app-jetified-firebase-messaging-24.0.0-29 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\b1dae75cb892297c5563f546ad35a972\transformed\jetified-firebase-messaging-24.0.0\res
+com.gpgondia.studentgrievance.app-jetified-play-services-basement-18.3.0-30 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\b2f96afd99b1c659dae7ce3a023bdb2f\transformed\jetified-play-services-basement-18.3.0\res
+com.gpgondia.studentgrievance.app-jetified-circleimageview-3.1.0-31 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\b357a1243ff16aa6992d0a2b426e3022\transformed\jetified-circleimageview-3.1.0\res
+com.gpgondia.studentgrievance.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-32 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\c04dba93c1567a806a65523c605f04fc\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.gpgondia.studentgrievance.app-jetified-appcompat-resources-1.7.0-33 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\c348e9e114db658b5df08d5bd45829bc\transformed\jetified-appcompat-resources-1.7.0\res
+com.gpgondia.studentgrievance.app-jetified-glide-4.16.0-34 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\c397721f3c8e36b32648491f9469d62f\transformed\jetified-glide-4.16.0\res
+com.gpgondia.studentgrievance.app-lifecycle-livedata-core-2.6.2-35 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\c72d9b336be3c5838d29d19bb423df2c\transformed\lifecycle-livedata-core-2.6.2\res
+com.gpgondia.studentgrievance.app-jetified-firebase-common-21.0.0-36 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\d96ed11ecf477297624481d4d6c9f4e7\transformed\jetified-firebase-common-21.0.0\res
+com.gpgondia.studentgrievance.app-jetified-play-services-measurement-api-22.0.1-37 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\dd26e5a9c8eb67b019bc0ab8624d49cd\transformed\jetified-play-services-measurement-api-22.0.1\res
+com.gpgondia.studentgrievance.app-jetified-customview-poolingcontainer-1.0.0-38 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\e5650408caafc091fddb59b9e35f45e9\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.gpgondia.studentgrievance.app-cardview-1.0.0-39 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\e8d5b4ad93aa8fad713f843ffad32738\transformed\cardview-1.0.0\res
+com.gpgondia.studentgrievance.app-jetified-play-services-auth-20.7.0-40 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\e8ff2289dc5946d800b1293eeaf0fedd\transformed\jetified-play-services-auth-20.7.0\res
+com.gpgondia.studentgrievance.app-jetified-ads-adservices-java-1.0.0-beta05-41 C:\Users\RTSoft\.gradle\caches\9.0.0\transforms\fec050c65de2a45c51580d035259e6f1\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
+com.gpgondia.studentgrievance.app-pngs-42 D:\Student Grievance App\StudentGrievanceApp\app\build\generated\res\pngs\debug
+com.gpgondia.studentgrievance.app-res-43 D:\Student Grievance App\StudentGrievanceApp\app\build\generated\res\processDebugGoogleServices
+com.gpgondia.studentgrievance.app-resValues-44 D:\Student Grievance App\StudentGrievanceApp\app\build\generated\res\resValues\debug
+com.gpgondia.studentgrievance.app-packageDebugResources-45 D:\Student Grievance App\StudentGrievanceApp\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.gpgondia.studentgrievance.app-packageDebugResources-46 D:\Student Grievance App\StudentGrievanceApp\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.gpgondia.studentgrievance.app-debug-47 D:\Student Grievance App\StudentGrievanceApp\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.gpgondia.studentgrievance.app-debug-48 D:\Student Grievance App\StudentGrievanceApp\app\src\debug\res
+com.gpgondia.studentgrievance.app-main-49 D:\Student Grievance App\StudentGrievanceApp\app\src\main\res

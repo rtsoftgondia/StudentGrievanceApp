@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.gpgondia.studentgrievance.app-mergeDebugResources-45:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\RTSoft\\.gradle\\caches\\9.0.0\\transforms\\329a1bc993e7b97681dbb338ec2afbb6\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

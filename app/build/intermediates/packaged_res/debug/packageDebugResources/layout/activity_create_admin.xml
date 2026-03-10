@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#060F1E">
+
+    <View android:layout_width="280dp" android:layout_height="280dp"
+        android:layout_gravity="top|end" android:layout_marginTop="-100dp"
+        android:layout_marginEnd="-80dp"
+        android:background="@drawable/bg_circle_bottom" android:alpha="0.07"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+            android:background="#0A1728" app:titleTextColor="#E8F4FF"/>
+
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+            android:scrollbars="none">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingLeft="16dp" android:paddingRight="16dp"
+                android:paddingTop="20dp" android:paddingBottom="40dp">
+
+                <!-- ══ Hero Banner ══ -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:background="@drawable/bg_card_glow_orange"
+                    android:padding="18dp" android:layout_marginBottom="18dp">
+                    <FrameLayout android:layout_width="54dp" android:layout_height="54dp"
+                        android:layout_marginEnd="16dp">
+                        <View android:layout_width="54dp" android:layout_height="54dp"
+                            android:background="@drawable/bg_member_avatar_mentor"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:layout_gravity="center" android:text="🛡️" android:textSize="24sp"/>
+                    </FrameLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                        android:layout_height="wrap_content" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Create HOD Admin" android:textColor="#E8F4FF"
+                            android:textSize="17sp" android:textStyle="bold" android:layout_marginBottom="3dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Assign a department administrator"
+                            android:textColor="#37474F" android:textSize="12sp"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- ══ Form Card ══ -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card_elevated"
+                    android:orientation="vertical" android:padding="22dp"
+                    android:layout_marginBottom="20dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:layout_marginBottom="20dp">
+                        <View android:layout_width="3dp" android:layout_height="16dp"
+                            android:background="#FFB74D" android:layout_marginEnd="10dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="ADMIN DETAILS" android:textColor="#FFB74D"
+                            android:textSize="11sp" android:textStyle="bold" android:letterSpacing="0.15"/>
+                    </LinearLayout>
+
+                    <!-- Full Name -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Full Name" android:textColor="#37474F"
+                        android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_marginBottom="14dp"
+                        app:boxBackgroundColor="#081625" app:boxStrokeColor="#1565C0"
+                        app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp"
+                        app:hintEnabled="false">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_admin_name"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="textPersonName" android:imeOptions="actionNext"
+                            android:textColor="#E8F4FF" android:hint="e.g. Dr. Rajesh Sharma"
+                            android:paddingTop="14dp" android:paddingBottom="14dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Email -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Email Address" android:textColor="#37474F"
+                        android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_marginBottom="14dp"
+                        app:boxBackgroundColor="#081625" app:boxStrokeColor="#1565C0"
+                        app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp"
+                        app:hintEnabled="false">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_admin_email"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="textEmailAddress" android:imeOptions="actionNext"
+                            android:textColor="#E8F4FF" android:hint="admin@gpgondia.ac.in"
+                            android:paddingTop="14dp" android:paddingBottom="14dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Mobile -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Mobile Number" android:textColor="#37474F"
+                        android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        android:layout_marginBottom="14dp"
+                        app:boxBackgroundColor="#081625" app:boxStrokeColor="#1565C0"
+                        app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp"
+                        app:hintEnabled="false">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_admin_mobile"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="phone" android:maxLength="10" android:imeOptions="actionNext"
+                            android:textColor="#E8F4FF" android:hint="10-digit mobile"
+                            android:paddingTop="14dp" android:paddingBottom="14dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Department -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Department" android:textColor="#37474F"
+                        android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                        android:layout_marginBottom="14dp"
+                        app:boxBackgroundColor="#081625" app:boxStrokeColor="#1565C0"
+                        app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp"
+                        app:hintEnabled="false">
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/actv_department"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="none" android:focusable="false"
+                            android:focusableInTouchMode="false" android:cursorVisible="false"
+                            android:textColor="#E8F4FF" android:hint="Select department"
+                            android:paddingTop="14dp" android:paddingBottom="14dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Temp Password -->
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Temporary Password" android:textColor="#37474F"
+                        android:textSize="11sp" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                        app:passwordToggleEnabled="true" android:layout_marginBottom="24dp"
+                        app:boxBackgroundColor="#081625" app:boxStrokeColor="#1565C0"
+                        app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp"
+                        app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp"
+                        app:hintEnabled="false">
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_admin_password"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:inputType="textPassword" android:imeOptions="actionDone"
+                            android:textColor="#E8F4FF" android:hint="min. 6 characters"
+                            android:paddingTop="14dp" android:paddingBottom="14dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <ProgressBar android:id="@+id/progress_bar"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_gravity="center" android:visibility="gone"
+                        android:layout_marginBottom="12dp"/>
+
+                    <LinearLayout android:id="@+id/btn_create_admin"
+                        android:layout_width="match_parent" android:layout_height="54dp"
+                        android:background="@drawable/bg_btn_primary" android:gravity="center">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="→  Create Admin Account" android:textColor="#FFFFFF"
+                            android:textSize="15sp" android:textStyle="bold"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- ══ Existing Admins Section ══ -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="12dp">
+                    <View android:layout_width="3dp" android:layout_height="15dp"
+                        android:background="#EF5350" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="EXISTING ADMINS" android:textColor="#EF5350"
+                        android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.15"/>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_no_admins"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:visibility="gone"
+                    android:text="No HOD admins created yet."
+                    android:textColor="#263238" android:textSize="13sp"
+                    android:layout_marginBottom="8dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recycler_view_admins"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</FrameLayout>
